@@ -1,0 +1,28 @@
+body {
+  font-family: sans-serif;
+  padding: 20px;
+}
+
+form {
+  max-width: 500px;
+}
+
+div {
+  margin-bottom: 20px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 8px;
+}
+
+textarea {
+  min-height: 120px;
+}
+
+button {
+  padding: 10px 20px;
+  cursor: pointer;
+}
